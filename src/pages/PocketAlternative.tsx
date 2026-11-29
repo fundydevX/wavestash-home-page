@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -20,7 +21,6 @@ import {
 import { Button } from "@/components/ui/button";
 import { GooglePlayButton } from "@/components/wavestash/GooglePlayButton";
 import { Header } from "@/components/wavestash/Header";
-import { PocketComparisonTable } from "@/components/wavestash/PocketComparisonTable";
 import { SiteFooter } from "@/components/wavestash/SiteFooter";
 import { WaveStashLibraryScreen } from "@/components/wavestash/WaveStashLibraryScreen";
 
@@ -121,10 +121,10 @@ export default function PocketAlternative() {
                   variant="ghost"
                   className="group h-14 rounded-2xl px-5 font-semibold text-ocean-dark hover:bg-white/80"
                 >
-                  <a href="#comparison">
-                    See how it compares
+                  <Link to="/compare-offline-readers">
+                    Compare offline readers
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                  </a>
+                  </Link>
                 </Button>
               </div>
               <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-ink/60 sm:text-xs">
@@ -183,24 +183,6 @@ export default function PocketAlternative() {
                   <p className="mt-3 text-base leading-7 text-ink/60 sm:text-sm sm:leading-6">{benefit.text}</p>
                 </article>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="comparison" className="section-pad bg-paper" aria-labelledby="comparison-heading">
-          <div className="site-container">
-            <div className="max-w-[900px]">
-              <p className="eyebrow text-ocean">How WaveStash compares</p>
-              <h2 id="comparison-heading" className="section-title mt-4 text-ocean-dark">
-                WaveStash vs Stiva, Instapaper, Readwise Reader and Matter
-              </h2>
-              <p className="mt-6 max-w-[680px] text-base leading-7 text-ink/60">
-                Compare the approaches to platforms, pricing and library storage. WaveStash is built for local, offline reading on Android, with a free core and a one-time Pro upgrade.
-              </p>
-            </div>
-
-            <div className="mt-10">
-              <PocketComparisonTable />
             </div>
           </div>
         </section>

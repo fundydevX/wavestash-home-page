@@ -21,6 +21,9 @@ export function SiteFooter() {
             <Link to="/pocket" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">
               Pocket alternative
             </Link>
+            <Link to="/compare-offline-readers" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">
+              Compare offline readers
+            </Link>
             <a
               href="https://fundydevx.github.io/wavestashprivacypolicy/"
               target="_blank"
