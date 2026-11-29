@@ -18,7 +18,7 @@ export function SiteFooter() {
             <a href="/#reading" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">Reading</a>
             <a href="/#more-than-articles" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">More than articles</a>
             <a href="/#pro" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">Pro</a>
-            <Link to="/pocket-alternative" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">
+            <Link to="/pocket" className="flex min-h-11 items-center rounded hover:text-white sm:min-h-0">
               Pocket alternative
             </Link>
             <a

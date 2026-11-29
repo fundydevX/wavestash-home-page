@@ -70,7 +70,7 @@ export default function PocketAlternative() {
       "content",
       "Looking for a Pocket alternative? See whether WaveStash is a good fit for saving and revisiting links.",
     );
-    canonical?.setAttribute("href", "https://getwavestash.com/pocket-alternative");
+    canonical?.setAttribute("href", "https://getwavestash.com/pocket");
     window.scrollTo(0, 0);
 
     return () => {
@@ -108,7 +108,7 @@ export default function PocketAlternative() {
                 <span className="mt-2 block italic text-ocean">Pocket alternative?</span>
               </h1>
               <p className="mt-7 max-w-[570px] text-base leading-7 text-ink/65 sm:text-lg sm:leading-8">
-                Meet WaveStash: a place to keep the links you want to come back to. See how it fits your reading and saving habits.
+                Pocket shut down on July 8, 2025 — and took years of saved reading with it. WaveStash keeps your library on your phone: no account, no cloud, nothing anyone can delete.
               </p>
               <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
                 <GooglePlayButton className="w-full justify-center sm:w-auto" />
@@ -117,8 +117,8 @@ export default function PocketAlternative() {
                   variant="ghost"
                   className="group h-14 rounded-2xl px-5 font-semibold text-ocean-dark hover:bg-white/80"
                 >
-                  <a href="/#how-it-works">
-                    See how WaveStash works
+                  <a href="#comparison">
+                    See how it compares
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </a>
                 </Button>
@@ -134,6 +134,9 @@ export default function PocketAlternative() {
                   <Check className="h-4 w-4 text-ocean" /> No account required
                 </span>
               </div>
+              <p className="mt-4 text-sm font-semibold text-ocean-dark">
+                Pro is $19.99 once — not per month, not per year.
+              </p>
             </div>
 
             <div className="relative mx-auto w-full max-w-[290px] sm:max-w-[310px]">
@@ -180,7 +183,7 @@ export default function PocketAlternative() {
           </div>
         </section>
 
-        <section className="section-pad bg-paper" aria-labelledby="comparison-heading">
+        <section id="comparison" className="section-pad bg-paper" aria-labelledby="comparison-heading">
           <div className="site-container">
             <div className="max-w-[720px]">
               <p className="eyebrow text-ocean">How WaveStash compares</p>

@@ -40,8 +40,11 @@ jobs:
       - name: Build site
         run: pnpm build
 
-      - name: Add single-page app fallback
-        run: cp dist/index.html dist/404.html
+      - name: Add route fallbacks
+        run: |
+          cp dist/index.html dist/404.html
+          mkdir -p dist/pocket
+          cp dist/index.html dist/pocket/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
