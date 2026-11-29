@@ -56,6 +56,13 @@ export function ProPrivacy() {
                 <p className="mt-6 max-w-[540px] text-base leading-7 text-ink/60">
                   WaveStash is free to download. When you want unlimited highlights, notes, and listening, Pro is available as a simple one-time purchase—not a subscription.
                 </p>
+                <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+                  <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-ocean-dark">$19.99</p>
+                  <p className="border-l border-ink/15 pl-4 text-sm font-bold leading-5 text-ink/55">
+                    One-time purchase
+                    <span className="block text-xs font-medium text-ink/45">Pro for good</span>
+                  </p>
+                </div>
                 <div className="mt-7 inline-flex w-full max-w-full items-start gap-2 rounded-2xl bg-mist px-4 py-3 text-base font-bold leading-6 text-ocean-dark sm:w-auto sm:items-center sm:rounded-full sm:py-2 sm:text-xs">
                   <Check className="mt-1 h-4 w-4 shrink-0 text-ocean sm:mt-0" />
                   No subscription. No recurring bill.
