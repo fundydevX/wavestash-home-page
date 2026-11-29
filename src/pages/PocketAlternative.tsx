@@ -3,7 +3,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
-  Bookmark,
   Check,
   Headphones,
   Highlighter,
@@ -21,6 +20,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { GooglePlayButton } from "@/components/wavestash/GooglePlayButton";
 import { Header } from "@/components/wavestash/Header";
+import { PocketComparisonTable } from "@/components/wavestash/PocketComparisonTable";
 import { SiteFooter } from "@/components/wavestash/SiteFooter";
 import { WaveStashLibraryScreen } from "@/components/wavestash/WaveStashLibraryScreen";
 
@@ -189,40 +189,18 @@ export default function PocketAlternative() {
 
         <section id="comparison" className="section-pad bg-paper" aria-labelledby="comparison-heading">
           <div className="site-container">
-            <div className="max-w-[720px]">
+            <div className="max-w-[900px]">
               <p className="eyebrow text-ocean">How WaveStash compares</p>
               <h2 id="comparison-heading" className="section-title mt-4 text-ocean-dark">
-                A new home for your read-later habit
+                WaveStash vs Stiva, Instapaper, Readwise Reader and Matter
               </h2>
-              <p className="mt-6 max-w-[650px] text-base leading-7 text-ink/60">
-                If you used Pocket to hold onto interesting pages, WaveStash supports that same general need with a personal library for saving, organizing, and reading web pages.
+              <p className="mt-6 max-w-[680px] text-base leading-7 text-ink/60">
+                Compare the approaches to platforms, pricing and library storage. WaveStash is built for local, offline reading on Android, with a free core and a one-time Pro upgrade.
               </p>
             </div>
 
-            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:gap-7">
-              <article className="rounded-[26px] border border-ocean-dark/10 bg-white p-6 shadow-soft sm:p-8">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-mist text-ocean">
-                  <Bookmark className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 font-display text-2xl font-semibold text-ocean-dark">What you may be looking for</h3>
-                <ul className="mt-6 space-y-4 text-base leading-7 text-ink/65 sm:text-sm sm:leading-6">
-                  <li className="flex gap-3"><Bookmark className="mt-1 h-4 w-4 shrink-0 text-ocean" />A place to keep articles and useful links</li>
-                  <li className="flex gap-3"><Bookmark className="mt-1 h-4 w-4 shrink-0 text-ocean" />A way to find saved pages again</li>
-                  <li className="flex gap-3"><Bookmark className="mt-1 h-4 w-4 shrink-0 text-ocean" />A comfortable reading experience on your device</li>
-                </ul>
-              </article>
-
-              <article className="rounded-[26px] bg-ocean-dark p-6 text-white shadow-lift sm:p-8">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-[#73e0d3]">
-                  <Check className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 font-display text-2xl font-semibold">What WaveStash offers</h3>
-                <ul className="mt-6 space-y-4 text-base leading-7 text-white/70 sm:text-sm sm:leading-6">
-                  <li className="flex gap-3"><Check className="mt-1 h-4 w-4 shrink-0 text-[#73e0d3]" />Saving pages through Android’s Share menu</li>
-                  <li className="flex gap-3"><Check className="mt-1 h-4 w-4 shrink-0 text-[#73e0d3]" />Library search, tags, and reading status</li>
-                  <li className="flex gap-3"><Check className="mt-1 h-4 w-4 shrink-0 text-[#73e0d3]" />Clean reading with offline access and no account required</li>
-                </ul>
-              </article>
+            <div className="mt-10">
+              <PocketComparisonTable />
             </div>
           </div>
         </section>
