@@ -44,7 +44,11 @@ function ShareVisual() {
           <Share2 className="h-4 w-4 text-ink/45" />
         </div>
         <div className="mt-4 flex items-center gap-3 rounded-2xl bg-mist p-3 ring-2 ring-ocean/20">
+<<<<<<< HEAD
           <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="h-10 w-10 rounded-xl" />
+=======
+          <img src="images/wavestash-icon.png" alt="" className="h-10 w-10 rounded-xl" />
+>>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
           <div className="flex-1">
             <p className="text-base font-bold text-ink sm:text-xs">WaveStash</p>
             <p className="mt-0.5 text-sm text-ink/50 sm:text-[10px]">Save for offline reading</p>

@@ -13,7 +13,11 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
+<<<<<<< HEAD
       <BrowserRouter basename={import.meta.env.BASE_URL}>
+=======
+      <BrowserRouter basename="/wavestash-home-page">
+>>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
         <Routes>
           <Route path="/" element={<Index />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

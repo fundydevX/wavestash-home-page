@@ -17,7 +17,11 @@ export function ClosingSection() {
           <path d="M-90 348c190-160 331 105 522-31s312-73 480 28 334-29 576-140" stroke="currentColor" strokeWidth="1.2" />
         </svg>
         <div className="site-container relative text-center">
+<<<<<<< HEAD
           <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="mx-auto h-16 w-16 rounded-[20px] shadow-lift" />
+=======
+          <img src="images/wavestash-icon.png" alt="" className="mx-auto h-16 w-16 rounded-[20px] shadow-lift" />
+>>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
           <p className="eyebrow mt-7 text-[#73e0d3]">Your next good read is out there</p>
           <h2 className="mx-auto mt-4 max-w-[800px] text-balance font-display text-[clamp(2.75rem,12vw,3.75rem)] font-medium leading-[1.02] tracking-[-0.04em] sm:text-6xl sm:leading-[0.98] sm:text-wrap lg:text-7xl">
             Save it now. Read it
@@ -39,7 +43,11 @@ export function ClosingSection() {
         <div className="site-container border-t border-white/15 py-9">
           <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
             <a href="#top" className="flex w-fit items-center gap-3 rounded-xl">
+<<<<<<< HEAD
               <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="h-10 w-10 rounded-xl" />
+=======
+              <img src="images/wavestash-icon.png" alt="" className="h-10 w-10 rounded-xl" />
+>>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
               <div>
                 <p className="font-display text-2xl font-semibold tracking-tight">WaveStash</p>
                 <p className="text-[10px] text-white/50">Your private read-it-later library.</p>

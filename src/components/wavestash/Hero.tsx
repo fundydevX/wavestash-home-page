@@ -37,7 +37,11 @@ function BrowserArticle() {
         </p>
       </div>
       <div className="absolute -bottom-5 right-3 flex items-center gap-2 rounded-xl bg-ocean-dark px-3 py-2.5 text-[10px] font-semibold text-white shadow-lift">
+<<<<<<< HEAD
         <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="h-6 w-6 rounded-md" />
+=======
+        <img src="images/wavestash-icon.png" alt="" className="h-6 w-6 rounded-md" />
+>>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
         Saved to WaveStash
         <Check className="h-3.5 w-3.5 text-[#73e0d3]" />
       </div>
