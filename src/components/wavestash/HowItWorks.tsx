@@ -40,14 +40,14 @@ function ShareVisual() {
       <div className="w-full max-w-[292px] rounded-t-[26px] border border-ink/10 bg-white px-5 pb-5 pt-3 shadow-soft">
         <div className="mx-auto h-1 w-9 rounded-full bg-ink/15" />
         <div className="mt-4 flex items-center justify-between">
-          <p className="text-sm font-bold text-ink">Share via</p>
+          <p className="text-base font-bold text-ink sm:text-sm">Share via</p>
           <Share2 className="h-4 w-4 text-ink/45" />
         </div>
         <div className="mt-4 flex items-center gap-3 rounded-2xl bg-mist p-3 ring-2 ring-ocean/20">
           <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="h-10 w-10 rounded-xl" />
           <div className="flex-1">
-            <p className="text-xs font-bold text-ink">WaveStash</p>
-            <p className="mt-0.5 text-[10px] text-ink/50">Save for offline reading</p>
+            <p className="text-base font-bold text-ink sm:text-xs">WaveStash</p>
+            <p className="mt-0.5 text-sm text-ink/50 sm:text-[10px]">Save for offline reading</p>
           </div>
           <span className="flex h-5 w-5 items-center justify-center rounded-full bg-ocean text-white">
             <Check className="h-3 w-3" />
@@ -57,7 +57,7 @@ function ShareVisual() {
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-ink/5">
             <Copy className="h-4 w-4" />
           </span>
-          <span className="text-xs font-medium">Copy link</span>
+          <span className="text-base font-medium sm:text-xs">Copy link</span>
         </div>
       </div>
     </div>
@@ -131,7 +131,7 @@ export function HowItWorks() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-12 md:grid-cols-3 md:gap-6 lg:gap-9">
+        <div className="mt-10 grid gap-10 md:mt-14 md:grid-cols-3 md:gap-6 lg:gap-9">
           {steps.map((step) => (
             <div key={step.number} className="border-t border-ocean-dark/15 pt-5">
               <div className="mb-5 flex items-center gap-3">
@@ -141,11 +141,11 @@ export function HowItWorks() {
                 {step.number === "02" && <Share2 className="h-4 w-4 text-ocean/50" />}
                 {step.number === "03" && <BookOpenCheck className="h-4 w-4 text-ocean/50" />}
               </div>
-              {step.visual}
-              <h3 className="mt-6 font-display text-[1.7rem] font-semibold leading-tight tracking-[-0.025em] text-ocean-dark">
+              <div className={step.number === "02" ? "block" : "hidden md:block"}>{step.visual}</div>
+              <h3 className="mt-6 text-balance font-display text-[1.7rem] font-semibold leading-tight tracking-[-0.025em] text-ocean-dark md:text-wrap">
                 {step.title}
               </h3>
-              <p className="mt-3 text-sm leading-6 text-ink/60">{step.description}</p>
+              <p className="mt-3 text-base leading-7 text-ink/60 sm:text-sm sm:leading-6">{step.description}</p>
             </div>
           ))}
         </div>

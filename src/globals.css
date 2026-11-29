@@ -82,7 +82,7 @@
   }
 
   .section-pad {
-    @apply py-20 sm:py-24 lg:py-28;
+    @apply py-16 sm:py-24 lg:py-28;
   }
 
   .eyebrow {
@@ -90,7 +90,7 @@
   }
 
   .section-title {
-    @apply font-display text-4xl font-medium leading-[1.04] tracking-[-0.035em] sm:text-5xl lg:text-[3.5rem];
+    @apply text-balance font-display text-4xl font-medium leading-[1.06] tracking-[-0.035em] sm:text-5xl sm:leading-[1.04] sm:text-wrap lg:text-[3.5rem];
   }
 }
 

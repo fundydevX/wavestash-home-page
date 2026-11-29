@@ -64,10 +64,11 @@ export function LibraryShowcase() {
       return matchesFilter && matchesSearch;
     });
   }, [filter, query]);
+  const isDefaultView = query.trim() === "" && filter === "All";
 
   return (
     <section id="library" className="section-pad bg-mist">
-      <div className="site-container grid items-center gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+      <div className="site-container grid items-center gap-10 sm:gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div>
           <p className="eyebrow text-ocean">Your personal reading library</p>
           <h2 className="section-title mt-4 text-ocean-dark">
@@ -78,14 +79,14 @@ export function LibraryShowcase() {
             Turn scattered links into a collection you’ll actually return to. Everything is easy to search, simple to organize, and ready when you are.
           </p>
 
-          <div className="mt-8 space-y-5">
+          <div className="mt-7 space-y-5 sm:mt-8">
             <div className="flex gap-4">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-ocean shadow-sm">
                 <Search className="h-4 w-4" />
               </span>
               <div>
-                <h3 className="text-sm font-bold text-ink">Search by title, topic, or source</h3>
-                <p className="mt-1 text-sm leading-6 text-ink/55">Find the piece you remember without digging through browser history.</p>
+                <h3 className="text-base font-bold text-ink sm:text-sm">Search by title, topic, or source</h3>
+                <p className="mt-1 text-base leading-7 text-ink/55 sm:text-sm sm:leading-6">Find the piece you remember without digging through browser history.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -93,8 +94,8 @@ export function LibraryShowcase() {
                 <Tag className="h-4 w-4" />
               </span>
               <div>
-                <h3 className="text-sm font-bold text-ink">Organize around your interests</h3>
-                <p className="mt-1 text-sm leading-6 text-ink/55">Tags and reading status turn saves into a useful collection.</p>
+                <h3 className="text-base font-bold text-ink sm:text-sm">Organize around your interests</h3>
+                <p className="mt-1 text-base leading-7 text-ink/55 sm:text-sm sm:leading-6">Tags and reading status turn saves into a useful collection.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -102,21 +103,21 @@ export function LibraryShowcase() {
                 <WifiOff className="h-4 w-4" />
               </span>
               <div>
-                <h3 className="text-sm font-bold text-ink">Take the whole library offline</h3>
-                <p className="mt-1 text-sm leading-6 text-ink/55">Saved content stays available when the connection disappears.</p>
+                <h3 className="text-base font-bold text-ink sm:text-sm">Take the whole library offline</h3>
+                <p className="mt-1 text-base leading-7 text-ink/55 sm:text-sm sm:leading-6">Saved content stays available when the connection disappears.</p>
               </div>
             </div>
           </div>
         </div>
 
         <div className="mx-auto w-full max-w-[610px]">
-          <p className="mb-3 text-xs font-semibold text-ink/45">Interactive preview — try search or a filter</p>
+          <p className="mb-3 text-sm font-semibold text-ink/55 sm:text-xs">Interactive preview — try search or a filter</p>
           <div className="overflow-hidden rounded-[28px] border border-ocean-dark/10 bg-white shadow-soft">
-            <div className="border-b border-ink/10 bg-paper px-5 pb-5 pt-6 sm:px-7">
+            <div className="border-b border-ink/10 bg-paper px-4 pb-5 pt-6 sm:px-7">
               <div className="flex items-center justify-between">
                 <div>
                   <h3 className="font-display text-[2rem] font-semibold tracking-tight text-ocean-dark">WaveStash</h3>
-                  <p className="mt-1 flex items-center gap-1.5 text-[11px] font-medium text-ink/50">
+                  <p className="mt-1 flex items-center gap-1.5 text-xs font-medium text-ink/50 sm:text-[11px]">
                     <span className="h-2 w-2 rounded-full bg-ocean-light" />
                     {articles.length} saved · ready offline
                   </p>
@@ -130,14 +131,14 @@ export function LibraryShowcase() {
                   onChange={(event) => setQuery(event.target.value)}
                   placeholder="Search your reading library…"
                   aria-label="Search the sample reading library"
-                  className="h-12 rounded-xl border-ink/10 bg-white pl-11 pr-10 text-sm shadow-none focus-visible:ring-ocean/30"
+                  className="h-12 rounded-xl border-ink/10 bg-white pl-11 pr-12 text-base shadow-none focus-visible:ring-ocean/30 sm:text-sm"
                 />
                 {query && (
                   <button
                     type="button"
                     aria-label="Clear library search"
                     onClick={() => setQuery("")}
-                    className="absolute right-3 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full text-ink/40 hover:bg-mist"
+                    className="absolute right-1 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-ink/40 hover:bg-mist sm:right-3 sm:h-7 sm:w-7"
                   >
                     <X className="h-4 w-4" />
                   </button>
@@ -151,7 +152,7 @@ export function LibraryShowcase() {
                     aria-pressed={filter === item}
                     onClick={() => setFilter(item)}
                     className={cn(
-                      "rounded-full border border-ink/10 px-3.5 py-2 text-[11px] font-semibold text-ink/55",
+                      "min-h-11 rounded-full border border-ink/10 px-3.5 py-2 text-sm font-semibold text-ink/55 sm:min-h-0 sm:text-[11px]",
                       filter === item && "border-ocean bg-ocean text-white",
                     )}
                   >
@@ -161,17 +162,20 @@ export function LibraryShowcase() {
               </div>
             </div>
 
-            <div className="divide-y divide-ink/10 px-5 sm:px-7">
-              {visibleArticles.map((article) => (
-                <article key={article.title} className="flex gap-4 py-5">
-                  <img src={article.image} alt="" className="h-[86px] w-[68px] shrink-0 rounded-xl object-cover" />
+            <div className="divide-y divide-ink/10 px-4 sm:px-7">
+              {visibleArticles.map((article, index) => (
+                <article
+                  key={article.title}
+                  className={cn("flex gap-4 py-5", isDefaultView && index >= 2 && "hidden sm:flex")}
+                >
+                  <img src={article.image} alt="" className="h-[96px] w-[76px] shrink-0 rounded-xl object-cover sm:h-[86px] sm:w-[68px]" />
                   <div className="min-w-0 flex-1">
-                    <div className="flex items-start justify-between gap-3">
-                      <h4 className="font-display text-lg font-semibold leading-[1.12] text-ink">{article.title}</h4>
+                    <div className="flex items-start justify-between gap-2">
+                      <h4 className="text-balance font-display text-xl font-semibold leading-[1.12] text-ink sm:text-lg sm:text-wrap">{article.title}</h4>
                       <WifiOff className="mt-1 h-3.5 w-3.5 shrink-0 text-ocean/60" />
                     </div>
-                    <p className="mt-1.5 truncate text-[10px] text-ink/45">{article.source}</p>
-                    <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-[10px] font-medium text-ink/45">
+                    <p className="mt-1.5 truncate text-xs text-ink/45 sm:text-[10px]">{article.source}</p>
+                    <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-medium text-ink/45 sm:text-[10px]">
                       <span className="rounded-full bg-mist px-2.5 py-1 font-semibold text-ocean">{article.category}</span>
                       <span className="flex items-center gap-1"><Clock3 className="h-3 w-3" />{article.time}</span>
                       <span className={cn("flex items-center gap-1", article.status === "Finished" ? "text-[#25816b]" : "text-ocean")}>
@@ -181,14 +185,19 @@ export function LibraryShowcase() {
                   </div>
                 </article>
               ))}
+              {isDefaultView && visibleArticles.length > 2 && (
+                <p className="py-4 text-center text-sm font-medium text-ink/50 sm:hidden">
+                  {visibleArticles.length - 2} more saved pages · search or filter to explore
+                </p>
+              )}
               {visibleArticles.length === 0 && (
-                <div className="py-14 text-center">
+                <div className="py-12 text-center sm:py-14">
                   <Search className="mx-auto h-7 w-7 text-ocean/40" />
                   <p className="mt-3 font-display text-xl font-semibold text-ink">No saved pages found</p>
-                  <p className="mt-1 text-xs text-ink/50">Try another search or reading filter.</p>
+                  <p className="mt-1 text-base text-ink/50 sm:text-xs">Try another search or reading filter.</p>
                   <button
                     type="button"
-                    className="mt-4 rounded-lg px-3 py-2 text-xs font-bold text-ocean hover:bg-mist"
+                    className="mt-4 min-h-11 rounded-lg px-3 py-2 text-sm font-bold text-ocean hover:bg-mist sm:min-h-0 sm:text-xs"
                     onClick={() => {
                       setQuery("");
                       setFilter("All");

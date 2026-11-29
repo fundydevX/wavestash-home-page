@@ -62,19 +62,19 @@ export function MoreThanArticles() {
             </p>
           </div>
 
-          <div className="mt-14 grid gap-10 md:grid-cols-3 md:gap-8">
-            {extras.map((extra) => (
-              <div key={extra.label} className="border-t-2 border-ocean/20 pt-6">
+          <div className="mt-10 grid gap-8 md:mt-14 md:grid-cols-3">
+            {extras.map((extra, index) => (
+              <div key={extra.label} className={cn("border-t-2 border-ocean/20 pt-6", index === 0 && "hidden md:block")}>
                 <div className="flex items-center justify-between">
                   <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mist text-ocean">
                     <extra.icon className="h-5 w-5" strokeWidth={1.8} />
                   </span>
                   <span className="eyebrow text-[0.6rem] text-ink/40">{extra.label}</span>
                 </div>
-                <h3 className="mt-6 font-display text-[1.75rem] font-semibold leading-[1.06] tracking-tight text-ocean-dark">
+                <h3 className="mt-5 font-display text-[1.75rem] font-semibold leading-[1.06] tracking-tight text-ocean-dark md:mt-6">
                   {extra.title}
                 </h3>
-                <p className="mt-4 text-sm leading-6 text-ink/60">{extra.text}</p>
+                <p className="mt-4 text-base leading-7 text-ink/60 sm:text-sm sm:leading-6">{extra.text}</p>
               </div>
             ))}
           </div>
@@ -82,7 +82,7 @@ export function MoreThanArticles() {
       </section>
 
       <section className="overflow-hidden bg-[#e3f3f4]">
-        <div className="site-container grid items-center gap-12 py-16 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20 lg:py-24">
+        <div className="site-container grid items-center gap-10 py-14 sm:gap-12 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20 lg:py-24">
           <div className="relative flex min-h-[270px] items-center justify-center sm:min-h-[320px]" aria-label="A selection of public-domain classic books">
             <div className="absolute bottom-4 h-px w-[90%] bg-ocean-dark/15" />
             <div className="flex -space-x-5">
@@ -111,10 +111,10 @@ export function MoreThanArticles() {
               href={GOOGLE_PLAY_URL}
               target="_blank"
               rel="noreferrer"
-              className="group mt-7 inline-flex items-center gap-2 rounded-lg text-sm font-bold text-ocean-dark hover:text-ocean"
+              className="group mt-7 inline-flex min-h-12 items-center gap-2 rounded-lg text-base font-bold leading-6 text-ocean-dark hover:text-ocean sm:min-h-0 sm:text-sm"
             >
               Find your next classic on Google Play
-              <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
           </div>
         </div>

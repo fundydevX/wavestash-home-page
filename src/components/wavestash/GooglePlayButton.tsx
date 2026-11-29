@@ -36,7 +36,7 @@ export function GooglePlayButton({
     <Button
       asChild
       className={cn(
-        "group h-14 gap-2.5 rounded-2xl bg-ocean-dark px-3 text-xs font-semibold text-white shadow-lift hover:bg-[#0a4565] min-[360px]:px-5 min-[360px]:text-[0.95rem] sm:gap-3",
+        "group h-14 max-w-full gap-2.5 rounded-2xl bg-ocean-dark px-3 text-xs font-semibold text-white shadow-lift hover:bg-[#0a4565] min-[360px]:px-5 min-[360px]:text-[0.95rem] sm:gap-3",
         className,
       )}
     >

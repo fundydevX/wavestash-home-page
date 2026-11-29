@@ -49,7 +49,7 @@ function PhoneMockup() {
   return (
     <div className="absolute left-1/2 top-0 z-20 -translate-x-1/2 sm:left-auto sm:right-[2%] sm:translate-x-0">
       <div className="rounded-[43px] border-[7px] border-[#082c43] bg-[#082c43] p-[3px] shadow-phone">
-        <div className="w-[238px] sm:w-[264px] xl:w-[278px]">
+        <div className="w-[260px] sm:w-[264px] xl:w-[278px]">
           <WaveStashLibraryScreen />
         </div>
       </div>
@@ -78,7 +78,7 @@ export function Hero() {
         <path d="M-58 210C67 115 164 317 297 209s250-61 377 16" stroke="currentColor" strokeWidth="1.4" />
       </svg>
 
-      <div className="site-container relative grid items-center gap-10 pb-16 pt-14 sm:pt-16 lg:grid-cols-[0.94fr_1.06fr] lg:gap-5 lg:pb-20 lg:pt-20">
+      <div className="site-container relative grid items-center gap-10 pb-14 pt-12 sm:pb-16 sm:pt-16 lg:grid-cols-[0.94fr_1.06fr] lg:gap-5 lg:pb-20 lg:pt-20">
         <div className="relative z-30 max-w-[620px]">
           <div className="hero-enter flex items-center gap-2.5 text-ocean">
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-sm">
@@ -87,21 +87,21 @@ export function Hero() {
             <p className="eyebrow">Your web, ready offline</p>
           </div>
 
-          <h1 className="hero-enter hero-enter-delay-1 mt-6 font-display text-[3.65rem] font-medium leading-[0.91] tracking-[-0.055em] text-ocean-dark sm:text-[4.75rem] lg:text-[4.8rem] xl:text-[5.45rem]">
+          <h1 className="hero-enter hero-enter-delay-1 mt-5 text-balance font-display text-[clamp(2.9rem,14.5vw,3.65rem)] font-medium leading-[0.96] tracking-[-0.055em] text-ocean-dark sm:mt-6 sm:text-[4.75rem] sm:leading-[0.91] sm:text-wrap lg:text-[4.8rem] xl:text-[5.45rem]">
             Save the web.
             <span className="mt-2 block italic text-ocean">Read it anywhere.</span>
           </h1>
 
-          <p className="hero-enter hero-enter-delay-2 mt-7 max-w-[535px] text-base leading-7 text-ink/70 sm:text-lg sm:leading-8">
+          <p className="hero-enter hero-enter-delay-2 mt-6 max-w-[535px] text-base leading-7 text-ink/70 sm:mt-7 sm:text-lg sm:leading-8">
             Save the articles and web pages you want to read. WaveStash keeps them in a clean personal library, ready whenever you are—even without an internet connection.
           </p>
 
-          <div className="hero-enter hero-enter-delay-2 mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
+          <div className="hero-enter hero-enter-delay-2 mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
             <GooglePlayButton className="w-full justify-center sm:w-auto" />
             <Button
               asChild
               variant="ghost"
-              className="group h-14 rounded-2xl px-5 font-semibold text-ocean-dark hover:bg-white/80"
+              className="group h-14 w-full justify-center rounded-2xl px-5 font-semibold text-ocean-dark hover:bg-white/80 sm:w-auto"
             >
               <a href="#how-it-works">
                 See how it works
@@ -110,7 +110,7 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="hero-enter hero-enter-delay-3 mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-ink/60">
+          <div className="hero-enter hero-enter-delay-3 mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-ink/60 sm:text-xs">
             <span className="flex items-center gap-1.5">
               <Check className="h-4 w-4 text-ocean" /> Free to download
             </span>
@@ -120,16 +120,16 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="hero-enter hero-enter-delay-2 relative mx-auto h-[570px] w-full max-w-[570px] sm:h-[640px] lg:mx-0">
+        <div className="hero-enter hero-enter-delay-2 relative mx-auto h-[610px] w-full max-w-[570px] sm:h-[640px] lg:mx-0">
           <div className="absolute left-1/2 top-[44px] h-[450px] w-[450px] -translate-x-1/2 rounded-full border border-ocean/10 sm:left-auto sm:right-[-70px] sm:translate-x-0" />
           <div className="absolute left-1/2 top-[86px] h-[366px] w-[366px] -translate-x-1/2 rounded-full border border-ocean/10 sm:left-auto sm:right-[-28px] sm:translate-x-0" />
           <BrowserArticle />
           <PhoneMockup />
-          <div className="absolute left-0 top-[104px] z-30 flex items-center gap-2 rounded-xl bg-white px-3 py-2.5 text-[10px] font-semibold text-ink shadow-lift sm:hidden">
+          <div className="absolute left-0 top-[104px] z-30 flex items-center gap-2 rounded-xl bg-white px-3 py-2.5 text-xs font-semibold text-ink shadow-lift sm:hidden">
             <Share2 className="h-4 w-4 text-ocean" />
             Shared from your browser
           </div>
-          <div className="absolute bottom-4 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border border-ocean/10 bg-white px-4 py-2 text-[10px] font-semibold text-ink/60 shadow-sm sm:bottom-3 sm:left-0 sm:translate-x-0">
+          <div className="absolute bottom-4 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border border-ocean/10 bg-white px-4 py-2 text-xs font-semibold text-ink/60 shadow-sm sm:bottom-3 sm:left-0 sm:translate-x-0 sm:text-[10px]">
             <span className="h-2 w-2 rounded-full bg-[#28bca8]" />
             On your device. On your terms.
           </div>
@@ -141,7 +141,7 @@ export function Hero() {
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-ocean-dark">
             One home for what you want to read
           </p>
-          <p className="text-sm text-ink/55">Articles <span className="mx-2 text-ocean">·</span> Guides <span className="mx-2 text-ocean">·</span> Recipes <span className="mx-2 text-ocean">·</span> Tutorials <span className="mx-2 text-ocean">·</span> Research</p>
+          <p className="text-base leading-6 text-ink/55 sm:text-sm">Articles <span className="mx-2 text-ocean">·</span> Guides <span className="mx-2 text-ocean">·</span> Recipes <span className="mx-2 text-ocean">·</span> Tutorials <span className="mx-2 text-ocean">·</span> Research</p>
         </div>
       </div>
     </section>
