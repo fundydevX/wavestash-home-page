@@ -4,11 +4,11 @@ import { Button } from "@/components/ui/button";
 import { GooglePlayButton } from "./GooglePlayButton";
 
 const navigation = [
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Reading", href: "#reading" },
-  { label: "Your library", href: "#library" },
-  { label: "Beyond the web", href: "#more-than-articles" },
-  { label: "Pro", href: "#pro" },
+  { label: "How it works", href: "/#how-it-works" },
+  { label: "Reading", href: "/#reading" },
+  { label: "Your library", href: "/#library" },
+  { label: "Beyond the web", href: "/#more-than-articles" },
+  { label: "Pro", href: "/#pro" },
 ];
 
 export function Header() {
@@ -18,7 +18,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-ocean-dark/10 bg-white/95 backdrop-blur-md">
       <div className="site-container flex h-[76px] items-center justify-between gap-5">
         <a
-          href="#top"
+          href="/#top"
           className="flex shrink-0 items-center gap-3 rounded-xl"
           aria-label="WaveStash home"
           onClick={() => setMenuOpen(false)}
