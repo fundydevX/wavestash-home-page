@@ -54,7 +54,7 @@ export function ProPrivacy() {
                   <span className="block italic text-ocean">Yours for good.</span>
                 </h2>
                 <p className="mt-6 max-w-[540px] text-base leading-7 text-ink/60">
-                  WaveStash is free to download. When you want unlimited highlights, notes, and listening, Pro is available as a simple one-time purchase—not a subscription.
+                  WaveStash is free to download and use — the offline reader, free ebooks, and most features are completely free. When you want unlimited highlights, notes, and listening, Pro is available as a simple one-time purchase—not a subscription.
                 </p>
                 <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
                   <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-ocean-dark">$19.99</p>
