@@ -24,11 +24,7 @@ export function Header() {
           onClick={() => setMenuOpen(false)}
         >
           <img
-<<<<<<< HEAD
             src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`}
-=======
-            src="images/wavestash-icon.png"
->>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
             alt=""
             className="h-11 w-11 rounded-[13px] shadow-sm"
           />

@@ -86,13 +86,8 @@ export function ReadingExperience() {
           <div className={cn("reader-preview overflow-hidden rounded-[28px] shadow-phone", modeStyles[mode])}>
             <div className="flex items-center justify-between border-b border-current/10 px-4 py-4 sm:px-7">
               <div className="flex items-center gap-2.5">
-<<<<<<< HEAD
                 <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="h-8 w-8 rounded-[10px]" />
                 <span className="text-sm font-bold sm:text-xs">Reading view</span>
-=======
-                <img src="images/wavestash-icon.png" alt="" className="h-8 w-8 rounded-[10px]" />
-                <span className="text-xs font-bold">Reading view</span>
->>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
               </div>
               <div className="flex items-center gap-2">
                 <span className="mr-1 hidden items-center gap-1.5 text-[10px] font-semibold opacity-60 sm:flex">

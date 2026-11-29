@@ -122,11 +122,7 @@ export function LibraryShowcase() {
                     {articles.length} saved · ready offline
                   </p>
                 </div>
-<<<<<<< HEAD
                 <img src={`${import.meta.env.BASE_URL}images/wavestash-icon.png`} alt="" className="h-11 w-11 rounded-[14px]" />
-=======
-                <img src="images/wavestash-icon.png" alt="" className="h-11 w-11 rounded-[14px]" />
->>>>>>> fc01affd7613224e0f6cc24eb9c69cf374b1b64d
               </div>
               <div className="relative mt-5">
                 <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-ink/35" />
