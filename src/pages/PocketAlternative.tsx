@@ -2,8 +2,12 @@ import { useEffect } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
+  BadgeCheck,
   Bookmark,
   Check,
+  Headphones,
+  Highlighter,
+  Palette,
   Search,
   Share2,
   WifiOff,
@@ -135,7 +139,7 @@ export default function PocketAlternative() {
                 </span>
               </div>
               <p className="mt-4 text-sm font-semibold text-ocean-dark">
-                Pro is $19.99 once — not per month, not per year.
+                Free to download — saving, offline reading, search and 75,000 free classics included.
               </p>
             </div>
 
@@ -280,6 +284,62 @@ export default function PocketAlternative() {
                 </AccordionItem>
               ))}
             </Accordion>
+          </div>
+        </section>
+
+        <section className="section-pad bg-paper" aria-labelledby="pocket-pro-heading">
+          <div className="site-container">
+            <div className="rounded-[28px] border border-ocean-dark/10 bg-white px-5 py-8 shadow-soft sm:rounded-[32px] sm:px-10 sm:py-10 lg:px-14 lg:py-14">
+              <div className="grid gap-8 sm:gap-10 lg:grid-cols-[1fr_0.85fr] lg:items-center lg:gap-20">
+                <div>
+                  <div className="flex items-center gap-2 text-ocean">
+                    <BadgeCheck className="h-5 w-5" />
+                    <p className="eyebrow">WaveStash Pro</p>
+                  </div>
+                  <h2 id="pocket-pro-heading" className="section-title mt-4 text-ocean-dark">
+                    One upgrade.
+                    <span className="block italic text-ocean">Yours for good.</span>
+                  </h2>
+                  <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+                    <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-ocean-dark">$19.99</p>
+                    <p className="border-l border-ink/15 pl-4 text-sm font-bold leading-5 text-ink/55">
+                      One-time purchase
+                      <span className="block text-xs font-medium text-ink/45">Pro for good</span>
+                    </p>
+                  </div>
+                  <div className="mt-7 inline-flex w-full max-w-full items-start gap-2 rounded-2xl bg-mist px-4 py-3 text-base font-bold leading-6 text-ocean-dark sm:w-auto sm:items-center sm:rounded-full sm:py-2 sm:text-xs">
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-ocean sm:mt-0" />
+                    No subscription. No recurring bill.
+                  </div>
+                </div>
+
+                <div className="border-t border-ink/10 pt-7 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink/45">Pro unlocks</p>
+                  <div className="mt-5 flex items-center gap-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-mist text-ocean">
+                      <Highlighter className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="font-display text-xl font-semibold text-ink">Unlimited highlights and notes</p>
+                      <p className="mt-0.5 text-xs leading-5 text-ink/50">Free tier includes 30 highlights/notes combined.</p>
+                    </div>
+                  </div>
+                  <div className="mt-5 flex items-center gap-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-mist text-ocean">
+                      <Headphones className="h-5 w-5" />
+                    </span>
+                    <p className="font-display text-xl font-semibold text-ink">Unlimited offline listening</p>
+                  </div>
+                  <div className="mt-5 flex items-center gap-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-mist text-ocean">
+                      <Palette className="h-5 w-5" />
+                    </span>
+                    <p className="font-display text-xl font-semibold text-ink">Full theme gallery</p>
+                  </div>
+                  <GooglePlayButton className="mt-8 w-full justify-center" />
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
