@@ -17,3 +17,10 @@ Available packages and libraries:
 - You ALREADY have ALL the shadcn/ui components and their dependencies installed. So you don't need to install them again.
 - You have ALL the necessary Radix UI components installed.
 - Use prebuilt components from the shadcn/ui library after importing them. Note that these files shouldn't be edited, so make new components if you need to change them.
+
+# GitHub Pages deployment
+
+- Preserve `pnpm-lock.yaml` and the pnpm workflow. Use `pnpm install --frozen-lockfile` and `pnpm build`; do not migrate to npm.
+- Preserve the repository-derived Pages `base` in `vite.config.ts` and the `BrowserRouter` basename from `import.meta.env.BASE_URL` in `src/App.tsx`.
+- Reference public assets with `import.meta.env.BASE_URL` in React or `%BASE_URL%` in `index.html`; do not use root-relative `/images/...` URLs.
+- Preserve `.github/workflows/deploy.yml`, its `main` trigger, and deployment of `dist` unless the deployment target is intentionally changed.
