@@ -14,6 +14,7 @@ const products = [
   {
     name: "WaveStash",
     platform: "Android",
+    offline: "Saved pages and books on your device",
     pricing: "Free core; Pro is $19.99 once",
     threeYearCost: "Free: $0 · Pro: $19.99 × 1 = $19.99",
     account: "No account; your library stays on your device",
@@ -22,6 +23,7 @@ const products = [
     name: "Stiva",
     href: "https://stiva.app/",
     platform: "Apple devices",
+    offline: "Offline article reading",
     pricing: "See Stiva’s current pricing",
     threeYearCost: "Current plan price × 3 years",
     account: "See current sync and storage details",
@@ -30,6 +32,7 @@ const products = [
     name: "Instapaper",
     href: "https://www.instapaper.com/",
     platform: "Web, iOS and Android",
+    offline: "Offline reading in mobile apps",
     pricing: "Free and Premium options",
     threeYearCost: "Free: $0 · Premium: current price × 3 years",
     account: "Account-based library",
@@ -38,6 +41,7 @@ const products = [
     name: "Readwise Reader",
     href: "https://readwise.io/read",
     platform: "Web, iOS and Android",
+    offline: "Offline reading in mobile apps",
     pricing: "Readwise subscription",
     threeYearCost: "Current subscription price × 3 years",
     account: "Readwise account and synced library",
@@ -46,6 +50,7 @@ const products = [
     name: "Matter",
     href: "https://getmatter.com/",
     platform: "Apple devices and web",
+    offline: "Offline reading in mobile apps",
     pricing: "Free and Premium options",
     threeYearCost: "Free: $0 · Premium: current price × 3 years",
     account: "Matter account and synced library",
@@ -54,26 +59,27 @@ const products = [
 
 const rows = [
   { label: "Platforms", key: "platform" },
+  { label: "Offline reading", key: "offline" },
   { label: "Pricing", key: "pricing" },
   { label: "Three-year cost", key: "threeYearCost" },
   { label: "Account & library", key: "account" },
 ] as const;
 
-export function PocketComparisonTable() {
+export function OfflineReaderComparisonTable() {
   return (
     <div>
       <p className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-ink/50 sm:hidden">
-        Swipe to compare all five apps
+        Swipe to compare all five readers
       </p>
       <div className="overflow-hidden rounded-[24px] border border-ocean-dark/10 bg-white shadow-soft">
         <Table className="min-w-[1040px] table-fixed">
           <TableCaption className="bg-white px-5 pb-5 pt-4 text-left text-xs leading-5 text-ink/55">
-            For subscriptions, multiply the current annual price by 3 or the monthly price by 36. Taxes, discounts and future price changes are not included. Visit each provider’s official site for current plans and product details.
+            For subscriptions, multiply the current annual price by 3 or the monthly price by 36. Taxes, discounts and future price changes are not included. Features and plans can change; visit each provider’s official site for current details.
           </TableCaption>
           <TableHeader className="bg-ocean-dark">
             <TableRow className="border-white/10 hover:bg-transparent">
               <TableHead className="w-[150px] px-5 py-5 text-xs font-bold uppercase tracking-[0.14em] text-white/65">
-                Compare
+                Reader feature
               </TableHead>
               {products.map((product, index) => (
                 <TableHead
@@ -128,8 +134,7 @@ export function PocketComparisonTable() {
       <div className="mt-5 flex items-start gap-3 rounded-2xl border border-ocean/15 bg-mist px-5 py-4 text-sm leading-6 text-ink/65">
         <Info className="mt-0.5 h-5 w-5 shrink-0 text-ocean" />
         <p>
-          <strong className="font-bold text-ocean-dark">Pocket import: No — not yet.</strong>{" "}
-          WaveStash does not currently import Pocket exports. You can add web pages through Android’s Share menu.
+          Save or download your reading before going offline. With WaveStash, saving webpages and downloading content requires internet access; your saved library is then ready offline.
         </p>
       </div>
     </div>
