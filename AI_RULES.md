@@ -21,6 +21,7 @@ Available packages and libraries:
 # GitHub Pages deployment
 
 - Preserve `pnpm-lock.yaml` and the pnpm workflow. Use `pnpm install --frozen-lockfile` and `pnpm build`; do not migrate to npm.
-- Preserve the repository-derived Pages `base` in `vite.config.ts` and the `BrowserRouter` basename from `import.meta.env.BASE_URL` in `src/App.tsx`.
-- Reference public assets with `import.meta.env.BASE_URL` in React or `%BASE_URL%` in `index.html`; do not use root-relative `/images/...` URLs.
+- The production site uses the custom root domain `https://getwavestash.com/`; keep Vite `base` set to `/` and the `BrowserRouter` basename set to `import.meta.env.BASE_URL`.
+- Keep `public/CNAME` containing exactly `getwavestash.com`; the Pages workflow copies it into `dist` during the build.
+- Reference public assets with `import.meta.env.BASE_URL` in React or `%BASE_URL%` in `index.html`. Use `https://getwavestash.com/` for canonical and absolute social metadata URLs.
 - Preserve `.github/workflows/deploy.yml`, its `main` trigger, and deployment of `dist` unless the deployment target is intentionally changed.
