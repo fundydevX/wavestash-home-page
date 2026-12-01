@@ -15,26 +15,17 @@ const products = [
     name: "WaveStash",
     platform: "Android",
     offline: "Saved pages and books on your device",
-    pricing: "Free core; Pro is $19.99 once",
-    threeYearCost: "Free: $0 · Pro: $19.99 × 1 = $19.99",
+    pricing: "Free core; Pro is $19.99 USD once",
+    threeYearCost: "Free: $0 USD · Pro: $19.99 USD once",
     account: "No account; your library stays on your device",
-  },
-  {
-    name: "Stiva",
-    href: "https://stiva.app/",
-    platform: "Apple devices",
-    offline: "Offline article reading",
-    pricing: "See Stiva’s current pricing",
-    threeYearCost: "Current plan price × 3 years",
-    account: "See current sync and storage details",
   },
   {
     name: "Instapaper",
     href: "https://www.instapaper.com/",
     platform: "Web, iOS and Android",
     offline: "Offline reading in mobile apps",
-    pricing: "Free and Premium options",
-    threeYearCost: "Free: $0 · Premium: current price × 3 years",
+    pricing: "Free option; Premium is $5.99 USD/month",
+    threeYearCost: "$215.64 USD ($5.99 USD/month × 36)",
     account: "Account-based library",
   },
   {
@@ -42,18 +33,9 @@ const products = [
     href: "https://readwise.io/read",
     platform: "Web, iOS and Android",
     offline: "Offline reading in mobile apps",
-    pricing: "Readwise subscription",
-    threeYearCost: "Current subscription price × 3 years",
+    pricing: "$9.99 USD/month subscription",
+    threeYearCost: "$359.64 USD ($9.99 USD/month × 36)",
     account: "Readwise account and synced library",
-  },
-  {
-    name: "Matter",
-    href: "https://getmatter.com/",
-    platform: "Apple devices and web",
-    offline: "Offline reading in mobile apps",
-    pricing: "Free and Premium options",
-    threeYearCost: "Free: $0 · Premium: current price × 3 years",
-    account: "Matter account and synced library",
   },
 ];
 
@@ -69,12 +51,12 @@ export function OfflineReaderComparisonTable() {
   return (
     <div>
       <p className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-ink/50 sm:hidden">
-        Swipe to compare all five readers
+        Swipe to compare all three readers
       </p>
       <div className="overflow-hidden rounded-[24px] border border-ocean-dark/10 bg-white shadow-soft">
-        <Table className="min-w-[1040px] table-fixed">
+        <Table className="min-w-[800px] table-fixed">
           <TableCaption className="bg-white px-5 pb-5 pt-4 text-left text-xs leading-5 text-ink/55">
-            For subscriptions, multiply the current annual price by 3 or the monthly price by 36. Taxes, discounts and future price changes are not included. Features and plans can change; visit each provider’s official site for current details.
+            Three-year subscription totals use the listed monthly plans for 36 months. Taxes, discounts and future price changes are not included. Features and plans can change; visit each provider’s official site for current details.
           </TableCaption>
           <TableHeader className="bg-ocean-dark">
             <TableRow className="border-white/10 hover:bg-transparent">

@@ -88,7 +88,7 @@ export default function CompareOfflineReaders() {
     document.title = "Compare Offline Web Readers | WaveStash";
     description?.setAttribute(
       "content",
-      "Compare WaveStash, Stiva, Instapaper, Readwise Reader and Matter by offline access, platforms, pricing, three-year cost and library storage.",
+      "Compare WaveStash, Instapaper and Readwise Reader by offline access, Android support, pricing, three-year cost and library storage.",
     );
     canonical?.setAttribute("href", "https://getwavestash.com/compare-offline-readers");
     window.scrollTo(0, 0);
@@ -128,7 +128,7 @@ export default function CompareOfflineReaders() {
                 <span className="mt-2 block italic text-ocean">web readers.</span>
               </h1>
               <p className="mt-7 max-w-[610px] text-base leading-7 text-ink/65 sm:text-lg sm:leading-8">
-                See how WaveStash, Stiva, Instapaper, Readwise Reader and Matter approach offline access, platform support, long-term cost and your reading library.
+                See how WaveStash, Instapaper and Readwise Reader approach offline reading on Android, long-term cost and your reading library.
               </p>
               <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
                 <Button
@@ -144,7 +144,7 @@ export default function CompareOfflineReaders() {
               </div>
               <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-ink/60 sm:text-xs">
                 <span className="flex items-center gap-1.5">
-                  <Check className="h-4 w-4 text-ocean" /> Five readers
+                  <Check className="h-4 w-4 text-ocean" /> Three Android-compatible readers
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Check className="h-4 w-4 text-ocean" /> Five practical criteria
@@ -204,7 +204,7 @@ export default function CompareOfflineReaders() {
             <div className="max-w-[850px]">
               <p className="eyebrow text-ocean">Offline reader comparison</p>
               <h2 id="reader-comparison-heading" className="section-title mt-4 text-ocean-dark">
-                Five readers, side by side
+                Three readers, side by side
               </h2>
               <p className="mt-6 max-w-[680px] text-base leading-7 text-ink/60">
                 Compare the essentials at a glance, then follow the official product links to confirm current features and subscription rates before choosing.
@@ -213,6 +213,48 @@ export default function CompareOfflineReaders() {
 
             <div className="mt-10">
               <OfflineReaderComparisonTable />
+            </div>
+
+            <div className="mt-8 overflow-hidden rounded-[28px] bg-ocean-dark text-white shadow-lift" aria-labelledby="savings-heading">
+              <div className="p-6 sm:p-8 lg:p-10">
+                <p className="eyebrow text-[#73e0d3]">Three-year savings</p>
+                <h3 id="savings-heading" className="mt-4 max-w-[680px] font-display text-3xl font-semibold leading-tight sm:text-4xl">
+                  WaveStash Pro vs monthly subscriptions
+                </h3>
+                <p className="mt-4 max-w-[700px] text-base leading-7 text-white/70">
+                  WaveStash Pro costs $19.99 USD once. Here is how that compares with paying either competitor’s listed monthly plan for three years.
+                </p>
+              </div>
+
+              <div className="grid border-t border-white/15 md:grid-cols-2">
+                <article className="p-6 sm:p-8 lg:px-10">
+                  <p className="text-sm font-bold text-white/65">WaveStash Pro vs Instapaper</p>
+                  <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-[#73e0d3]">$195.65</p>
+                    <p className="text-sm font-bold text-white/70">USD saved</p>
+                  </div>
+                  <p className="mt-4 text-sm leading-6 text-white/65">
+                    $215.64 USD − $19.99 USD = <strong className="text-white">$195.65 USD</strong>
+                  </p>
+                  <p className="mt-1 text-xs leading-5 text-white/50">Instapaper: 36 months × $5.99 USD/month</p>
+                </article>
+
+                <article className="border-t border-white/15 p-6 sm:p-8 md:border-l md:border-t-0 lg:px-10">
+                  <p className="text-sm font-bold text-white/65">WaveStash Pro vs Readwise Reader</p>
+                  <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    <p className="font-display text-5xl font-semibold tracking-[-0.04em] text-[#73e0d3]">$339.65</p>
+                    <p className="text-sm font-bold text-white/70">USD saved</p>
+                  </div>
+                  <p className="mt-4 text-sm leading-6 text-white/65">
+                    $359.64 USD − $19.99 USD = <strong className="text-white">$339.65 USD</strong>
+                  </p>
+                  <p className="mt-1 text-xs leading-5 text-white/50">Readwise Reader: 36 months × $9.99 USD/month</p>
+                </article>
+              </div>
+
+              <p className="border-t border-white/15 px-6 py-4 text-xs leading-5 text-white/50 sm:px-8 lg:px-10">
+                Savings compare WaveStash Pro’s one-time price with 36 months of each listed subscription. Taxes, discounts and future price changes are not included.
+              </p>
             </div>
           </div>
         </section>
