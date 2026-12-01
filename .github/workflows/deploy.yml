@@ -40,13 +40,6 @@ jobs:
       - name: Build site
         run: pnpm build
 
-      - name: Add route fallbacks
-        run: |
-          cp dist/index.html dist/404.html
-          mkdir -p dist/pocket dist/compare-offline-readers
-          cp dist/index.html dist/pocket/index.html
-          cp dist/index.html dist/compare-offline-readers/index.html
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
