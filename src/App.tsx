@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import PocketAlternative from "./pages/PocketAlternative";
 import CompareOfflineReaders from "./pages/CompareOfflineReaders";
+import FreeBooksAndroid from "./pages/FreeBooksAndroid";
 
 const queryClient = new QueryClient();
 
@@ -20,6 +21,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/pocket" element={<PocketAlternative />} />
           <Route path="/compare-offline-readers" element={<CompareOfflineReaders />} />
+          <Route path="/free-books-android" element={<FreeBooksAndroid />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

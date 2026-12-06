@@ -1,6 +1,6 @@
-import { ArrowUpRight, BookOpen, FileText, Headphones } from "lucide-react";
+import { ArrowRight, BookOpen, FileText, Headphones } from "lucide-react";
+import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
-import { GOOGLE_PLAY_URL } from "./GooglePlayButton";
 
 const extras = [
   {
@@ -107,15 +107,13 @@ export function MoreThanArticles() {
             <p className="mt-6 max-w-[510px] text-base leading-7 text-ink/65">
               Explore more than 75,000 free public-domain ebooks through built-in discovery. Download a classic, import your own EPUBs, and keep them alongside your saved web pages.
             </p>
-            <a
-              href={GOOGLE_PLAY_URL}
-              target="_blank"
-              rel="noreferrer"
+            <Link
+              to="/free-books-android"
               className="group mt-7 inline-flex min-h-12 items-center gap-2 rounded-lg text-base font-bold leading-6 text-ocean-dark hover:text-ocean sm:min-h-0 sm:text-sm"
             >
-              Find your next classic on Google Play
-              <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </a>
+              Explore free books for Android
+              <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </div>
         </div>
       </section>

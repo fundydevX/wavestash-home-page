@@ -8,6 +8,7 @@ const navigation = [
   { label: "Reading", href: "/#reading" },
   { label: "Your library", href: "/#library" },
   { label: "Beyond the web", href: "/#more-than-articles" },
+  { label: "Free books", href: "/free-books-android" },
   { label: "Pro", href: "/#pro" },
 ];
 
@@ -33,12 +34,12 @@ export function Header() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Main navigation">
           {navigation.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="rounded-md text-[0.84rem] font-semibold text-ink/70 transition-colors hover:text-ocean"
+              className="rounded-md text-[0.8rem] font-semibold text-ink/70 transition-colors hover:text-ocean xl:text-[0.84rem]"
             >
               {item.label}
             </a>

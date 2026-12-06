@@ -15,6 +15,42 @@ const routes = [
     description:
       "Compare WaveStash, Instapaper and Readwise Reader by offline access, Android support, pricing, three-year cost and library storage.",
   },
+  {
+    path: "free-books-android",
+    title: "75,000+ Free Books for Android | WaveStash",
+    description:
+      "Read 75,000+ free books on Android with WaveStash and Project Gutenberg. Optional Pro adds unlimited offline listening in realistic on-device AI voices.",
+    imageAlt: "WaveStash free books on Android",
+    structuredData: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://getwavestash.com/free-books-android#webpage",
+          url: "https://getwavestash.com/free-books-android",
+          name: "75,000+ Free Books for Android | WaveStash",
+          description:
+            "Read 75,000+ free books on Android with WaveStash and Project Gutenberg. Optional Pro adds unlimited offline listening in realistic on-device AI voices.",
+          about: { "@id": "https://getwavestash.com/free-books-android#app" },
+        },
+        {
+          "@type": "MobileApplication",
+          "@id": "https://getwavestash.com/free-books-android#app",
+          name: "WaveStash",
+          operatingSystem: "Android",
+          applicationCategory: "LifestyleApplication",
+          installUrl: "https://play.google.com/store/apps/details?id=app.wavestash.reader",
+          offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          featureList: [
+            "More than 75,000 free eBooks from Project Gutenberg",
+            "Offline book reading on Android",
+            "Optional one-time Pro upgrade",
+            "Unlimited offline listening with on-device AI voices in Pro",
+          ],
+        },
+      ],
+    },
+  },
 ];
 
 const distDirectory = fileURLToPath(new URL("../dist/", import.meta.url));
@@ -71,6 +107,7 @@ function createRouteHtml(route) {
     ["property", "og:url", url],
     ["property", "og:title", route.title],
     ["property", "og:description", route.description],
+    ["property", "og:image:alt", route.imageAlt ?? "WaveStash personal reading library"],
     ["name", "twitter:title", route.title],
     ["name", "twitter:description", route.description],
   ];
@@ -81,6 +118,16 @@ function createRouteHtml(route) {
       metaPattern(attribute, name),
       (tag) => setAttribute(tag, "content", content),
       `the ${name} metadata`,
+    );
+  }
+
+  if (route.structuredData) {
+    const json = JSON.stringify(route.structuredData).replace(/</g, "\\u003c");
+    html = updateTag(
+      html,
+      /<\/head>/i,
+      () => `  <script id="free-books-structured-data" type="application/ld+json">${json}</script>\n  </head>`,
+      "the closing head tag",
     );
   }
 
